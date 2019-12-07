@@ -1,1 +1,2 @@
-Welcome to the CSGOServer wiki!
+# ÍNDICE
+* ¿Cómo añado o cambio el GSLT?
